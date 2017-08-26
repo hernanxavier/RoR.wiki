@@ -14,4 +14,11 @@ Posteriormente se instala CURL con:
 ## USO BÁSICO DE RVM
 Luego de instalados los requisitos previos podemos utilizar RVM para crear conjuntos de GemSets que contengan las versiones y gemas utilizadas para un proyecto específico.
 
+### Versión de RUBY (Verificación)
+- rvm list
+
+### Intalar otra versión de RUBY
+- rvm install < Vesrion > Ejemplo: rvm install 2.1.1
+
+
 
