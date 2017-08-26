@@ -1,1 +1,3 @@
-Welcome to the RoR wiki!
+#Elige tu sistema operativo:
+
+## Mac OSX
