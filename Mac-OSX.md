@@ -26,8 +26,10 @@ Luego de instalados los requisitos previos podemos utilizar RVM para crear conju
 ## CREACIION DE UN GEMSET PARA UN PROYECTO
 Luego de tener la versión deseada de RUBY instalada en el ordenador, debemos crear espacios de trabajo llamados GEMSET, estos almacenan los archivos y librerías necesarias para nuestro un proyecto en desarrollo, evitando conflictos de versiones con otros proyectos. Antes de crear un GEMSET, esmejor organizarnos creando un directorio para el proyecto y ubicarnos en este y para crear un nuevo GEMSET tenemos el siguiente comando:
 - ` rvm use <Version de Ruby> @ <Nombre del GEMSET> --create`
+
 Para verificar cuales son nuestras GEMSET existentes usamos:
 - ` rvm gemset list `
+
 Para usar un GEMSET:
 - ` rvm gemset use < Nombre de GEMSET>`
 
