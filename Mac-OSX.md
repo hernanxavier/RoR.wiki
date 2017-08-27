@@ -33,7 +33,17 @@ Para verificar cuales son nuestras GEMSET existentes usamos:
 Para usar un GEMSET:
 - ` rvm gemset use < Nombre de GEMSET>`
 
+## INSTALACIÓN DE RAILS
+Ya dentro de del directorio creado para el proyecto y con la GEMSET seleccionada procedemos a instalar rails:
+- ` gem install rails`
 
+Esto instalará en la GEMSET seleccionada la ultima versión de Rails dentro de ella.
+
+## CREACIÓN DE UN PROYECTO EN RAILS
+para crear un nuevo proyecto en rails unicamente ejecutamos:
+
+- ` rails new <Nombre del Proyecto> -d= <Motor DB> `
+- EJEMPLO: ` rails new . -d=postgresql`  En donde . es el nombre del directorio actual
 
 
 
